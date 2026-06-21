@@ -1,0 +1,11 @@
+create database 103r;
+use 103r;
+create table table1(id int,name varchar(20),email char(20),joining date,salary decimal(10,5),attendence float,mobile bigint,bio text);
+desc table1;
+insert into table1 values(1,"tirumal","t@gmail.com",'12-12-29',99900.222,99.00,988765554,"he is the good employee in our compony");
+select * from table1
+
+create table table2(id int,name varchar(30),email char(25),joining date,salary decimal(9,2),attendence float,mobile bigint,bio text);
+desc table2;
+insert into table2 values(2,"vinod","v@gmail.com",'12-02-26',3333.222,48.00,988765554,"he is the bad employee in our compony");
+select * from table2;
